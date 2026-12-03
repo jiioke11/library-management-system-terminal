@@ -41,7 +41,7 @@ The application uses SQLite to store book records in a `books` table.
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/jiioke11/library-management-system-terminal.git
    ```
 
 2. Navigate into the project directory:
